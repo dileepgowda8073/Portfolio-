@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dileep S | CS&E Student & Developer</title>
+  <meta name="description" content="Dileep S — Computer Science & Engineering Student at Sapthagiri NPS University" />
+  <meta property="og:title" content="Dileep S | Portfolio" />
+  <meta property="og:description" content="CS&E Student | Python Developer | Web Developer" />
+  <meta property="og:image" content="assets/images/preview.png" />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Particle Background -->
+  <div id="particles-js"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Dileep<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge animate">👋 Available for opportunities</div>
+      <h1 class="hero-title animate">
+        Hi, I'm <span class="gradient-text">Dileep S</span>
+      </h1>
+      <h2 class="hero-subtitle animate">
+        I'm a <span id="typed-text"></span>
+      </h2>
+      <p class="hero-desc animate">
+        Engineering student passionate about Python, web development, and software solutions. A quick learner with strong problem-solving skills, seeking opportunities to gain practical experience.
+      </p>
+      <div class="hero-cta animate">
+        <a href="assets/resume.pdf" download class="btn btn-primary">
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+        <a href="#projects" class="btn btn-secondary">View Projects</a>
+      </div>
+      <div class="hero-socials animate">
+        <a href="https://github.com/dileepgowda8073" target="_blank" aria-label="GitHub" class="social-link">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/dileep-s-6aa461377" target="_blank" aria-label="LinkedIn" class="social-link">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="#contact" aria-label="Contact" class="social-link">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-image animate">
+      <div class="profile-glow-ring">
+        <div class="glow-ring"></div>
+        <div class="glow-ring ring2"></div>
+        <img src="assets/images/profile.png" alt="Dileep - Java and Web Developer" class="profile-img" />
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos="fade-right">
+          <div class="about-img-frame">
+            <img src="assets/images/profile.png" alt="Dileep" class="about-img" />
+            <div class="about-img-badge">
+              <span class="badge-number">1+</span>
+              <span class="badge-label">Years Coding</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <h3>Computer Science &amp; Engineering Student</h3>
+          <p>I am an engineering student with skills in Python and basic web development, along with familiarity in tools like Git and version control. I am a quick learner with strong problem-solving and teamwork abilities.</p>
+          <p>I am interested in software development and looking for an opportunity to gain practical experience and contribute effectively to organizational growth.</p>
+
+          <div class="about-info-grid">
+            <div class="info-item"><span class="info-label">Name</span><span class="info-value">Dileep S</span></div>
+            <div class="info-item"><span class="info-label">Location</span><span class="info-value">Bengaluru, India</span></div>
+            <div class="info-item"><span class="info-label">Degree</span><span class="info-value">B.E. CS&E</span></div>
+            <div class="info-item"><span class="info-label">Availability</span><span class="info-value status-available">Open to Work</span></div>
+          </div>
+
+          <!-- Education Timeline -->
+          <div class="timeline">
+            <h4 class="timeline-heading">Education</h4>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body">
+                <span class="timeline-year">2025 – Present</span>
+                <h5>B.E. Computer Science &amp; Engineering</h5>
+                <p>Sapthagiri NPS University — CGPA: 8.93</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body">
+                <span class="timeline-year">2024</span>
+                <h5>Pre-University (PUC) — Om Sai PU College</h5>
+                <p>Percentage: 94.33% — Total Marks: 566</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body">
+                <span class="timeline-year">2022</span>
+                <h5>SSLC — Highway Public High School</h5>
+                <p>Percentage: 97.12% — Total Marks: 607</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-icons-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="skill-icon-card"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+        <div class="skill-icon-card"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+        <div class="skill-icon-card"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+        <div class="skill-icon-card"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        <div class="skill-icon-card"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+        <div class="skill-icon-card"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+        <div class="skill-icon-card"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+        <div class="skill-icon-card"><i class="devicon-spring-plain colored"></i><span>Spring</span></div>
+      </div>
+
+      <div class="skills-bars" data-aos="fade-up" data-aos-delay="200">
+        <div class="skill-bar" data-skill="90"><span class="skill-label">Java<span class="skill-pct">90%</span></span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill-bar" data-skill="85"><span class="skill-label">HTML / CSS<span class="skill-pct">85%</span></span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill-bar" data-skill="78"><span class="skill-label">JavaScript<span class="skill-pct">78%</span></span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill-bar" data-skill="72"><span class="skill-label">Python<span class="skill-pct">72%</span></span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill-bar" data-skill="70"><span class="skill-label">MySQL<span class="skill-pct">70%</span></span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill-bar" data-skill="65"><span class="skill-label">Spring Boot<span class="skill-pct">65%</span></span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill-bar" data-skill="80"><span class="skill-label">Git & GitHub<span class="skill-pct">80%</span></span><div class="bar"><div class="fill"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-btns" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card card animate" data-category="web" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/dileepgowda8073/financetracker" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Personal Finance Tracker</h3>
+          <p>Track income and expenses with visual charts, budget alerts, and monthly summaries. Real-time data visualization using Chart.js.</p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Chart.js</span>
+          </div>
+        </div>
+
+        <div class="project-card card animate" data-category="java" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-route"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Route Optimization System</h3>
+          <p>Multi-algorithm route optimizer implementing Dijkstra, Prim's MST, TSP heuristic, and Edmonds-Karp for real-world graph problems.</p>
+          <div class="tags">
+            <span>Java</span><span>Python</span><span>Flask</span><span>DSA</span>
+          </div>
+        </div>
+
+        <div class="project-card card animate" data-category="fullstack" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-bug"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>AI Debugging Assistant</h3>
+          <p>Flask-based intelligent debugging tool with static analysis engine, runtime error detection, and automatic fix suggestions powered by AI.</p>
+          <div class="tags">
+            <span>Python</span><span>Flask</span><span>JavaScript</span><span>AI</span>
+          </div>
+        </div>
+
+        <div class="project-card card animate" data-category="web" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>E-Commerce UI</h3>
+          <p>Modern e-commerce front-end with product filtering, cart functionality, responsive design, and smooth checkout flow.</p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card card animate" data-category="java" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-university"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Banking System (Java OOP)</h3>
+          <p>Console-based banking application implementing OOP principles — inheritance, polymorphism, encapsulation with account management.</p>
+          <div class="tags">
+            <span>Java</span><span>OOP</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="project-card card animate" data-category="fullstack" data-aos="fade-up" data-aos-delay="500">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-tasks"></i></div>
+            <div class="project-links">
+              <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Task Manager App</h3>
+          <p>Full-stack task manager with Spring Boot REST API, MySQL database, and a responsive JavaScript front end with real-time updates.</p>
+          <div class="tags">
+            <span>Spring Boot</span><span>MySQL</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Let's work together</h3>
+          <p>Whether you have a project in mind, a question, or just want to say hi — my inbox is always open!</p>
+          <div class="contact-details">
+            <a href="https://www.linkedin.com/in/dileep-s-6aa461377" target="_blank" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div><strong>LinkedIn</strong><span>/in/dileep-s-6aa461377</span></div>
+            </a>
+            <a href="https://github.com/dileepgowda8073" target="_blank" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div><strong>GitHub</strong><span>/dileepgowda8073</span></div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Location</strong><span>Bengaluru, India</span></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form card" id="contact-form" data-aos="fade-left">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="user_name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="user_email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="send-btn">
+            <span id="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+            <span id="btn-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+          </button>
+          <div id="form-success" class="form-success" style="display:none;">
+            <i class="fas fa-check-circle"></i> Message sent successfully!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <span class="gradient-text">Dileep S</span> &copy; <span id="year"></span></p>
+      <div class="footer-socials">
+        <a href="https://github.com/dileepgowda8073" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/dileep-s-6aa461377" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#contact" aria-label="Contact"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
